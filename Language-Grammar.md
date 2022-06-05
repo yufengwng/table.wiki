@@ -33,4 +33,5 @@ DIGIT_BIN : [0-1]
 DIGIT_HEX : [0-9|a-f|A-F]
 
 BLANKS : [ \t\v\f\r\n]+ -> ignored
+COMMENTS : `#` (~`\n`)* -> ignored
 ```
