@@ -1,1 +1,1 @@
-Welcome to the lantern wiki!
+Welcome to the `laftale` wiki!
