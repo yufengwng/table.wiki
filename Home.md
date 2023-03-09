@@ -1,1 +1,1 @@
-Welcome to the `laftale` wiki!
+Welcome to the `tile-lang` wiki!
