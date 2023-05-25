@@ -1,1 +1,1 @@
-Welcome to the `tile-lang` wiki!
+Welcome to the `tofu-lang` wiki!
