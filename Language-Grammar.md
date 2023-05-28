@@ -2,7 +2,7 @@
 # Syntactic Rules
 
 program
-  : expr ( `;` expr )* `;`?
+  : expr ( SEP+ expr )* SEP*
 
 expr
   : expr ( REL_OP expr )+           # Relations
@@ -15,6 +15,8 @@ expr
   | INT | REAL | BOOL               # Literals
 
 # Lexical Rules
+
+SEP : `;` | `\n`
 
 REL_OP : `<` | `>` | `<=` | `>=` | `==` | `!=`
 
