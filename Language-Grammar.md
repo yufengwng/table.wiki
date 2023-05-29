@@ -5,7 +5,8 @@ program
   : expr ( SEP+ expr )* SEP*
 
 expr
-  : expr ( REL_OP expr )+           # Relations
+  : IDENT `=` expr                  # Assignment
+  | expr ( REL_OP expr )+           # Relations
   | expr ( `+` | `-` ) expr         # Terms
   | expr ( `*` | `/` | `%` ) expr   # Factors
   | `-` expr                        # Negation
